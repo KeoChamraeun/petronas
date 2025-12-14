@@ -1,0 +1,25 @@
+.container {
+  padding: 16px;
+  border-radius: 8px;
+  background-color: #fff;
+  border: 1px solid #f0f0f0;
+  transition: all 0.2s;
+}
+
+.container:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.khmer-category {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.totalContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px dashed #e8e8e8;
+}
